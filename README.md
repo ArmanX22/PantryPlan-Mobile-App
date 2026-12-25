@@ -6,6 +6,16 @@
 
 ---
 
+## 📱 সরাসরি Android অ্যাপ ডাউনলোড করুন (Public Download)
+
+যারা কোড না চালিয়ে সরাসরি মোবাইলে অ্যাপটি ব্যবহার করতে চান, তারা নিচের লিংক থেকে **PantryPlan APK** ডাউনলোড করে Android ফোনে ইনস্টল করতে পারবেন:
+
+- 👉 **[PantryPlan.apk ডাউনলোড করুন (v1.0.0)](https://github.com/ArmanX22/PantryPlan-Mobile-App/releases/latest/download/PantryPlan.apk)**
+- অথবা **[Releases পেজ](https://github.com/ArmanX22/PantryPlan-Mobile-App/releases)** থেকে ডাউনলোড করুন।
+
+*(ইনস্টল করার সময় ফোনে "Install from unknown sources" পারমিশন চাইলে Allow দিন।)*
+
+---
 ## 🎯 প্রজেক্টের মূল কাজ কী?
 
 অনেক সময় বাসায় কী কী খাবার বা উপকরণ আছে তা মনে না থাকায় প্রয়োজনের অতিরিক্ত বাজার হয়ে যায় অথবা খাবার মেয়াদোত্তীর্ণ হয়ে নষ্ট হয়। **PantryPlan** এই সমস্যার সহজ সমাধান দেয়:
